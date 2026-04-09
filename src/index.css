@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+html, body {
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+  font-family: 'Poppins', sans-serif;    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
